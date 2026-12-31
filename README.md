@@ -17,6 +17,7 @@ Free use covers **personal learning, evaluation, and illustrative use in open-so
 ## Full Commercial Editions (Pro & Team)
 Need commercial rights, all 180+ nodes × Light/Dark themes, 15 complete 2027 AI/cloud-native templates, brand recoloring CLI, or 30× 16 MP (5000×3200) hero master SVGs?
 
+- **Payhip Official Store**: [Pro 180 Vector System (`$24`)](https://payhip.com/b/qGXHM) · [Team Commercial Suite (`$39`)](https://payhip.com/b/b2kOf) · [Free 18 Starter (`$0`)](https://payhip.com/b/rhetQ)
 - **Gumroad Official Store (Starter `$0+` / Pro `$24` / Team `$39`)**: https://rorschach27.gumroad.com/l/isocloud-ai-stack-vectors
   - Launch promo code `LAUNCH2027` gives **20% off** Pro (`$19.20`) & Team (`$31.20`) through `2027-01-31`.
 
